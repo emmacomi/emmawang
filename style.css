@@ -83,7 +83,7 @@ img {
   margin: 0;
   background:
     linear-gradient(160deg, rgba(255, 227, 236, 0.78), rgba(230, 244, 233, 0.78)),
-    url("images/garden.jpg") center / cover no-repeat;
+    url("garden.jpg") center / cover no-repeat;
   min-height: 100vh;
   padding: 8rem 1.5rem;
   display: flex;
