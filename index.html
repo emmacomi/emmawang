@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Emma Wang</title>
+  <!-- ✏️ CHANGE: the browser tab text. -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ================= NAVIGATION BAR =================
+       One nav for the whole site. Each href="#something" scrolls to the
+       element with that id further down this page. -->
+  <header class="nav">
+    <a href="#home" class="logo">EMMA 🌸</a>
+    <!-- ✏️ CHANGE: the logo text. -->
+
+    <nav>
+      <a href="#home">HOME 🏠</a>
+      <a href="#about">ABOUT 🩷</a>
+      <a href="#academics">ACADEMICS ✏️</a>
+      <a href="#contact">CONTACT 💌</a>
+      <!-- To bring back Gallery or Diary later, add a link here and a matching
+           section below with the same id. Delete the CONTACT line if you don't want it. -->
+    </nav>
+  </header>
+
+  <!-- ================= HOME (hero) ================= -->
+  <section id="home" class="hero">
+    <p class="eyebrow">hello! I'm</p>
+    <h1>Emma Wang</h1>
+    <a href="#about" class="btn">LET'S GO!</a>
+    <!-- ✏️ CHANGE: the text above, and where the button scrolls (#about, #academics, #contact). -->
+  </section>
+
+
+  <!-- ================= ABOUT ================= -->
+  <div id="about">
+    <div class="page-header">
+      <!-- Pink-to-mint banner that divides the sections. Add an <h1> here if you
+           want a title, or delete this whole div for no banner. -->
+    </div>
+
+    <section>
+      <!-- ===== INTRO: photo on the left, text on the right ===== -->
+      <div class="about-grid">
+        <img src="images/about-me.jpeg" alt="Describe the photo" />
+        <!-- ✏️ CHANGE: alt text to describe your photo. -->
+
+        <div>
+          <h2>HELLO!</h2>
+          <p>My name is Emma Wang and I am from Baton Rouge, Louisiana and live with my twin sister Anna and my two lovely parents! I am now studying biomedical engineering on a premed track at Duke University. I love that it lets me combine problem solving with helping people: two things I want to dedicate my life to. You can see the projects and activities I’m working on over in my academics section.</p>
+          <p>Coming from a Chinese background, I love celebrating my culture through food. Every Lunar New Year, my family makes dumplings together, and every Mid-Autumn Festival we eat mooncakes. Now that I'm at Duke, I try to carry that same love in the kitchen, hoping to share the taste of home.</p>
+          <p>On a free day, I love baking with friends. After passing making brownies and banana bread out to our entire dorm, the RA's began asking what we were going to bake next LOL. When I’m not in the kitchen, I enjoy dancing, painting, or exploring campus (the Duke Nasher Art Museum is calling my name). I also love the occasional sappy romcom, with 10 Things I Hate About You and She’s the Man at the top of my list.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= ACADEMICS ================= -->
+  <div id="academics">
+    <div class="page-header"></div>
+
+    
+<section id="research">
+  <h2>RESEARCH &amp; PROJECTS</h2>
+
+  <div class="card-grid">
+
+    <!-- ================================= -->
+    <!-- DUKE UNIVERSITY -->
+    <!-- ================================= -->
+
+    <article class="card research-card">
+      <h3 class="institution">Duke University</h3>
+
+      <!-- PROJECT 1 -->
+      <div class="project">
+        <p class="lab">EGR 102: January 2027 - Present</p>
+
+        <h4>Staining and Analysis of Muscle Tissue</h4>
+
+        <p class="project-summary">
+          Analyzing blood concentrations in fluid lost during C-sections
+          to support improved detection and prevention of postpartum
+          hemorrhage.
+        </p>
+
+        <span class="tag">In Progress</span>
+        <span class="tag">Coding</span>
+        <span class="tag">Blood Analysis</span>
+
+        <button class="project-toggle" aria-expanded="false">
+          <span>View Project Details</span>
+          <span class="arrow">＋</span>
+        </button>
+
+        <div class="project-description" hidden>
+          <h5>Project Overview</h5>
+          <p>
+            This project focuses on analyzing blood concentrations
+            in fluid collected during C-sections, with the goal of
+            supporting research into postpartum hemorrhage prevention.
+          </p>
+
+          <h5>Research Objective</h5>
+          <p>
+            Investigate blood concentration measurements that may
+            help improve the identification and assessment of
+            blood loss during C-sections.
+          </p>
+
+          <h5>Current Status</h5>
+          <p>
+            Currently in progress.
+          </p>
+        </div>
+      </div>
+
+
+      <!-- PROJECT 2 -->
+      <div class="project">
+        <p class="lab">
+          EGR 101: August 2026 - December 2026
+        </p>
+
+        <h4>Donor Milk Tracking System for St. Paul's Millennium Hospital Milk Bank in Ethiopia</h4>
+
+        <p class="project-summary">
+          Designed an app that generates unique bag ID labels to help
+          a hospital milk bank in Ethiopia distinguish and track fresh
+          and pasteurized donor milk.
+        </p>
+
+        <span class="tag">Python</span>
+        <span class="tag">Engineering Design</span>
+        <span class="tag">Systems Management</span>
+        <span class="tag">Poster Presentation</span>
+
+        <button class="project-toggle" aria-expanded="false">
+          <span>View Project Details</span>
+          <span class="arrow">＋</span>
+        </button>
+
+        <div class="project-description" hidden>
+          <h5>Client Problem</h5>
+          <p>
+            St. Paul's Millennium Hospital in Ethiopia was establishing
+            a donor milk bank and needed a reliable way to track the milk 
+            from donation to distribution (including pasteurization, freezing, 
+            and thawing). Without a consistent labeling system, milk could get mixed, 
+            presenting safety risks for the NICU babies.
+          </p>
+
+          <h5>Our Solution</h5>
+          <p>
+            Our team developed a tracking system including two logbooks, 
+            compartmentalized bins, and an app that generates unique bag ID
+            labels for donor milk. The system was designed to make
+            labeling and tracking more organized while helping
+            distinguish between different stages of milk processing.
+          </p>
+
+          <h5>My Contributions</h5>
+          <p>
+            Collaborated with Yvonne Mutua, Alexa Rubayiza, and
+            Esther Seo to develop the tracking system as part of
+            a client-based engineering design project.
+          </p>
+
+          <h5>Project Outcome</h5>
+          <p>
+            Presented our proposed solution through a final
+            engineering design poster, demonstrating how a
+            digital labeling system could support milk bank
+            organization and traceability.
+          </p>
+        </div>
+      </div>
+    </article>
+
+
+    <!-- ================================= -->
+    <!-- LOUISIANA STATE UNIVERSITY -->
+    <!-- ================================= -->
+
+    <article class="card research-card">
+      <h3 class="institution">Louisiana State University</h3>
+
+      <!-- PROJECT 3 -->
+      <div class="project">
+        <p class="lab">
+          Hoffseth Lab: July 2025 - August 2026
+        </p>
+
+        <h4>Automatic Detection of Cortical and Trabecular Bone Borders</h4>
+
+        <p class="project-summary">
+          Developed a Python image-processing pipeline to automatically
+          identify the boundary between cortical and trabecular bone
+          in bovine femur cross-sections.
+        </p>
+
+        <span class="tag">Python</span>
+        <span class="tag">Image Processing</span>
+        <span class="tag">Scientific Imaging</span>
+        <span class="tag">Otsu Thresholding</span>
+        <span class="tag">Contour Extraction</span>
+        <span class="tag">Dry Lab</span>
+
+        <button class="project-toggle" aria-expanded="false">
+          <span>View Project Details</span>
+          <span class="arrow">＋</span>
+        </button>
+
+        <div class="project-description" hidden>
+          <h5>Research Objective</h5>
+          <p>
+            Develop an automated method for identifying the transition
+            between cortical and trabecular bone in bovine femur
+            cross-sections. More consistent boundary detection could
+            help make bone sample preparation and subsequent research
+            more precise.
+          </p>
+
+          <h5>Imaging Setup</h5>
+          <p>
+            Captured cross-sectional bone images using a Nikon Z6
+            camera and a three-ring LED lighting setup.
+          </p>
+
+          <h5>Methods</h5>
+          <p>
+            Developed a Python pipeline using the scikit-image
+            library. The process incorporated Otsu thresholding,
+            morphological operations, contour extraction, and
+            polynomial fitting to identify the boundary between
+            the two bone regions.
+          </p>
+
+          <h5>My Contributions</h5>
+          <p>
+            Developed and tested the image-processing pipeline,
+            adjusted image segmentation parameters, and evaluated
+            its ability to identify the cortical and trabecular
+            transition across different samples.
+          </p>
+
+          <h5>Results &amp; Limitations</h5>
+          <p>
+            The automated method successfully identified the
+            boundary in approximately 85–90% of tested images.
+            Challenges included uneven lighting and low contrast
+            between bone regions, which sometimes affected
+            segmentation accuracy.
+          </p>
+        </div>
+      </div>
+
+
+      <!-- PROJECT 4 -->
+      <div class="project">
+        <p class="lab">
+          Hoffseth Lab: May 2024 - July 2025
+        </p>
+
+        <h4>Optimal Imaging Backgrounds for Soybean Damage Classification</h4>
+
+        <p class="project-summary">
+          Investigated how imaging backgrounds, lighting conditions,
+          and camera settings affect the visibility and classification
+          of soybean damage in photographs.
+        </p>
+
+        <span class="tag">Python</span>
+        <span class="tag">Image Processing</span>
+        <span class="tag">Scientific Imaging</span>
+        <span class="tag">Data Analysis</span>
+        <span class="tag">Poster Presentation</span>
+        <span class="tag">Dry Lab</span>
+
+        <button class="project-toggle" aria-expanded="false">
+          <span>View Project Details</span>
+          <span class="arrow">＋</span>
+        </button>
+
+        <div class="project-description" hidden>
+          <h5>Research Objective</h5>
+          <p>
+            Investigate how different imaging backgrounds and
+            camera settings influence the visibility of soybean
+            damage. The goal was to identify imaging conditions
+            that make soybean surface damage easier to distinguish
+            and classify.
+          </p>
+
+          <h5>Experimental Setup</h5>
+          <p>
+            Collected 64 soybean images using four different
+            backgrounds: black, white, USDA yellow, and layered
+            blue materials. Images were captured under 16
+            combinations of lighting and camera conditions.
+          </p>
+
+          <h5>Methods</h5>
+          <p>
+            Used FIJI/ImageJ and Python to analyze image properties
+            and compare how lighting intensity, color temperature,
+            shutter speed, and camera settings affected the visibility
+            of smooth, cracked, and shriveled soybean surfaces.
+          </p>
+
+          <h5>My Contributions</h5>
+          <p>
+            Conducted image collection, organized experimental
+            conditions, and performed image-processing and data
+            analysis to compare the effectiveness of different
+            imaging setups.
+          </p>
+
+          <h5>Results &amp; Findings</h5>
+          <p>
+            Found that medium lighting intensity, cooler color
+            temperatures, and darker backgrounds generally improved
+            image visibility. The red color channel performed best
+            against blue backgrounds for smooth and cracked surfaces,
+            while the blue channel performed best against white
+            backgrounds for shriveled surfaces.
+          </p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+</div>
+    </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="contact-section">
+    <h2>GET IN TOUCH</h2>
+
+    <p>Questions, ideas, or just want to say hi? I'd love to hear from you.</p>
+
+    <div class="social-links">
+      <a href="https://www.linkedin.com/in/emma-wang-24251a2a3" target="_blank">LinkedIn</a>
+      <a href="mailto:emma.y.wang@example.com" class="btn">Email</a>
+      <a href="documents/Emma%20Wang%20CV%20(1).pdf" class="btn" target="_blank">Resume</a>
+      <!-- ✏️ CHANGE: example.com is not a real email domain, so this button won't
+           reach you. Replace the whole address with your real one. -->
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>Made with ♡, Emma Wang</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

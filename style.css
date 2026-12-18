@@ -1,0 +1,411 @@
+/* ---------- Your color palette: edit these! ---------- */
+:root {
+  --bg: #fffaf9;            /* warm blush white */
+  --surface: #ffffff;
+  --pink-light: #ffe3ec;
+  --pink: #f7b5ca;
+  --pink-deep: #c9346a;     /* soft rose for headings and buttons */
+  --green-light: #e6f4e9;   /* mint */
+  --green: #90EE90;         /* pastel sage */
+  --green-deep: #4a8763;    /* deeper green for text accents */
+  --text: #4a3a42;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "DM Sans", sans-serif;
+}
+
+/* ---------- Base ---------- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  line-height: 1.7;
+}
+
+h1, h2, h3 { font-family: var(--font-heading); }
+
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  color: var(--pink-deep);
+}
+
+/* Space between paragraphs */
+p { margin-bottom: 1rem; }
+
+/* ---------- Navigation ---------- */
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255, 245, 248, 0.85);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--pink-light);
+}
+
+.logo {
+  font-family: var(--font-heading);
+  font-size: 1.3rem;
+  color: var(--pink-deep);
+  text-decoration: none;
+}
+
+.nav nav a {
+  margin-left: 1.25rem;
+  color: var(--text);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav nav a:hover { color: var(--pink-deep); }
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Hero ---------- */
+/* Hero: pink melting into mint */
+.hero {
+  max-width: none;     /* lets the hero ignore the 1000px limit */
+  width: 100%;         /* stretches edge to edge */
+  margin: 0;
+  background:
+    linear-gradient(160deg, rgba(255, 227, 236, 0.78), rgba(230, 244, 233, 0.78)),
+    url("images/garden.jpg") center / cover no-repeat;
+  min-height: 100vh;
+  padding: 8rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.eyebrow { letter-spacing: 0.2em; text-transform: uppercase; font-size: 0.85rem; }
+.hero h1 { font-size: clamp(3rem, 8vw, 5.5rem); color: var(--pink-deep); }
+.hero h1 {
+  margin-bottom: 1.5rem;   /* ✏️ CHANGE: 1rem is tighter, 2.5rem is roomier */
+}
+.tagline { margin: 1rem 0 2rem; font-size: 1.15rem; }
+
+.btn {
+  display: inline-block;
+  padding: 0.8rem 1.8rem;
+  background: var(--pink-deep);
+  color: white;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: transform 0.2s;
+}
+.btn:hover { transform: translateY(-3px); }
+
+/* ---------- Cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: var(--surface);
+  padding: 1.5rem;
+  border-radius: 20px;
+  border: 1px solid var(--pink-light);
+  box-shadow: 0 6px 20px rgba(217, 101, 143, 0.08);
+  transition: transform 0.2s;
+}
+.card:hover { transform: translateY(-4px); }
+.card h3 { margin-bottom: 0.5rem; }
+
+/* Big institution header on research cards */
+.card .institution {
+  font-size: 1.6rem;          /* ✏️ CHANGE: make bigger or smaller */
+  color: var(--pink-deep);
+  line-height: 1.2;
+  margin-bottom: 0.2rem;
+}
+
+/* Small lab label under it */
+.card .lab {
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;     /* spaces the letters out */
+  text-transform: uppercase;  /* shows it in capitals automatically */
+  font-weight: 500;
+  color: var(--green-deep);
+  margin-bottom: 0.75rem;
+}
+/* Each project inside a research card */
+.project {
+  margin-top: 1.5rem;
+  padding-left: 1rem;                    /* the indent */
+  border-left: 3px solid var(--pink);    /* colored bar beside it */
+}
+.project:nth-of-type(even) { border-left-color: var(--green); }
+
+.project h4 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;                      /* bold title */
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+.project p { margin-bottom: 0.75rem; }   /* space between paragraphs */
+
+/* Tags: green pills */
+.tag {
+  display: inline-block;
+  margin-top: 0.75rem;
+  padding: 0.15rem 0.75rem;
+  background: var(--green-light);
+  color: var(--green-deep);
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+/* Blog posts: green accent bar */
+.post {
+  background: var(--surface);
+  padding: 1.5rem;
+  border-radius: 20px;
+  border-left: 5px solid var(--green);
+  margin-bottom: 1rem;
+}
+.date { font-size: 0.85rem; color: var(--green-deep); }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(90deg, var(--pink-light), var(--green-light));
+}
+
+/* Every other card gets a green border */
+.card:nth-child(even) { border-color: var(--green); }
+
+/* Little two-tone underline under section titles */
+h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 4px;
+  margin-top: 0.5rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pink), var(--green));
+}
+
+/* ---------- Gallery ---------- */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 6px solid white;
+  box-shadow: 0 6px 18px rgba(74, 58, 66, 0.12);
+  transition: transform 0.3s;
+}
+.gallery-grid img:hover { transform: scale(1.03) rotate(-1deg); }
+
+/* Hobby buttons: same pill look as tags, but clickable */
+.hobby-btn {
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body);
+  margin-right: 0.4rem;
+  transition: transform 0.2s, background 0.2s;
+}
+.hobby-btn:hover { transform: translateY(-2px); }
+
+/* The button for the hobby that's currently open */
+.hobby-btn.active-hobby {
+  background: var(--pink-deep);
+  color: white;
+}
+
+/* Spacing for the photo panel, and make sure "hidden" really hides it */
+.hobby-panel { margin-top: 1rem; }
+[hidden] { display: none !important; }
+
+/* Keeps the research card from stretching too wide */
+  .research-card {
+  grid-column: 1 / -1;
+  max-width: 100%;
+  margin-bottom: 1.5rem;   /* ✏️ CHANGE: 1rem is tighter, 2.5rem is roomier */
+}
+
+/* Resume section */
+.resume-section {
+  text-align: Left;
+}
+
+/* ---------- Contact ---------- */
+.contact-section {
+  text-align: Left;
+}
+.contact-section h2::after {
+}
+
+.social-links {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: Left;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.social-links a {
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  background: var(--green-light);
+  color: var(--green-deep);
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: transform 0.2s;
+}
+.social-links a:hover { transform: translateY(-2px); }
+.social-links a:nth-child(even) {
+  background: var(--pink-light);
+  color: var(--pink-deep);
+}
+
+/* ---------- Fade-in on scroll ---------- */
+.reveal {
+  opacity: 0;
+  translate: 0 24px;
+  transition: opacity 0.2s ease, translate 0.2s ease, transform 0.2s;  /* quick reset */
+}
+.reveal.visible {
+  opacity: 1;
+  translate: 0 0;
+  transition: opacity 0.9s ease, translate 0.9s ease, transform 0.2s; /* slow fade-in */
+}
+
+/* Sections stop just below the sticky nav when you click a tab */
+[id] { scroll-margin-top: 70px; }
+
+/* Respect people who turn off animations in their device settings */
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; translate: none; transition: none; }
+}
+
+
+
+/* ===== EXPANDABLE PROJECT TABS ===== */
+
+.project-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #eadde5;
+  padding: 10px 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  color: inherit;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.project-toggle:hover {
+  color: #c477a0;
+}
+
+.project-toggle .arrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 1.3rem;
+  color: #c477a0;
+  margin-left: 12px;
+}
+
+.project-description {
+  padding: 12px 0;
+  animation: fadeIn 0.25s ease;
+}
+
+.project-description p {
+  line-height: 1.7;
+  margin-bottom: 12px;
+}
+
+.project-description[hidden] {
+  display: none;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== PROJECT SUMMARIES ===== */
+
+.project-summary {
+  line-height: 1.7;
+  margin: 10px 0 14px;
+}
+
+/* ===== EXPANDABLE DETAILS ===== */
+
+.project-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding: 12px 0;
+  background: transparent;
+  border: none;
+  border-top: 1px solid #eadde5;
+  color: #c477a0;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  cursor: pointer;
+  text-align: left;
+}
+
+.project-toggle:hover {
+  color: #a65380;
+}
+
+.project-toggle .arrow {
+  font-size: 1.2rem;
+}
+
+.project-description {
+  padding: 12px 0;
+  line-height: 1.7;
+}
+
+.project-description h5 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  margin: 15px 0 5px;
+}
+
+.project-description[hidden] {
+  display: none;
+}
